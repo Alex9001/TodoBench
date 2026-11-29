@@ -65,14 +65,14 @@ test -f "$offscreen_plugin" || {
 mkdir -p "$app_dir/usr/plugins/platforms"
 cp "$offscreen_plugin" "$app_dir/usr/plugins/platforms/"
 
-desktop="$app_dir/usr/share/applications/com.todobench.TodoBench.desktop"
-icon="$app_dir/usr/share/icons/hicolor/scalable/apps/todobench.svg"
+desktop="$app_dir/usr/share/applications/io.github.alex9001.TodoBench.desktop"
+icon="$app_dir/usr/share/icons/hicolor/scalable/apps/io.github.alex9001.TodoBench.svg"
 test -f "$desktop"
 test -f "$icon"
 
 output="$output_dir/TodoBench-${version}-${release_arch}.AppImage"
 desktop-file-validate "$desktop"
-appstreamcli validate --no-net "$app_dir/usr/share/metainfo/com.todobench.TodoBench.appdata.xml"
+appstreamcli validate --no-net "$app_dir/usr/share/metainfo/io.github.alex9001.TodoBench.metainfo.xml"
 update_information="gh-releases-zsync|Alex9001|TodoBench|latest|TodoBench-*-${release_arch}.AppImage.zsync"
 QMAKE="$qmake" NO_STRIP=1 LDAI_OUTPUT="$output" LDAI_UPDATE_INFORMATION="$update_information" "$linuxdeploy" \
     --appdir "$app_dir" \

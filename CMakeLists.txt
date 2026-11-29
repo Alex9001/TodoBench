@@ -400,12 +400,12 @@ install(TARGETS TodoBench
 install(DIRECTORY docs/ DESTINATION ${CMAKE_INSTALL_DATADIR}/doc/TodoBench OPTIONAL)
 install(FILES LICENSE README.md packaging/THIRD_PARTY_NOTICES.md
     DESTINATION ${CMAKE_INSTALL_DATADIR}/doc/TodoBench)
-install(FILES packaging/linux/todobench.desktop
-    DESTINATION ${CMAKE_INSTALL_DATADIR}/applications RENAME com.todobench.TodoBench.desktop)
-install(FILES packaging/linux/todobench.svg
+install(FILES packaging/linux/io.github.alex9001.TodoBench.desktop
+    DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+install(FILES packaging/linux/io.github.alex9001.TodoBench.svg
     DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
-install(FILES packaging/linux/com.todobench.TodoBench.metainfo.xml
-    DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo RENAME com.todobench.TodoBench.appdata.xml)
+install(FILES packaging/linux/io.github.alex9001.TodoBench.metainfo.xml
+    DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 
 option(TODOBENCH_BUNDLE_RUNTIME "Bundle Qt runtime files next to the application" OFF)
 if(TODOBENCH_BUNDLE_RUNTIME)
