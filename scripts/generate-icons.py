@@ -12,4 +12,4 @@ png = cairosvg.svg2png(url=str(assets / 'todobench.svg'), output_width=1024, out
 image = Image.open(io.BytesIO(png))
 image.save(assets / 'todobench.ico', sizes=[(n, n) for n in (16, 24, 32, 48, 64, 128, 256)])
 image.save(assets / 'todobench.icns')
-(root / 'packaging/linux/todobench.svg').write_bytes((assets / 'todobench.svg').read_bytes())
+(root / 'packaging/linux/io.github.alex9001.TodoBench.svg').write_bytes((assets / 'todobench.svg').read_bytes())

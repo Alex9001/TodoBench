@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>com.todobench.TodoBench</id>
+  <id>io.github.alex9001.TodoBench</id>
   <metadata_license>MIT</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
   <name>TodoBench</name>
@@ -12,7 +12,7 @@
       can be exported and imported as standard 7-Zip archives.
     </p>
   </description>
-  <launchable type="desktop-id">com.todobench.TodoBench.desktop</launchable>
+  <launchable type="desktop-id">io.github.alex9001.TodoBench.desktop</launchable>
   <developer_name>TodoBench contributors</developer_name>
   <url type="homepage">https://alex9001.github.io/TodoBench/</url>
   <releases>
